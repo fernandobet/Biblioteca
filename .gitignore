@@ -1,4 +1,7 @@
 #Compilacion .NET
 bin/
 obj/
+#Visual Studio
 .vs/
+#Archivos del proyecto
+notas.txt
