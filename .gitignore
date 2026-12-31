@@ -1,0 +1,4 @@
+#Compilacion .NET
+bin/
+obj/
+.vs/
