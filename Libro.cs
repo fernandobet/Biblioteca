@@ -3,4 +3,5 @@ public class Libro{
     public required string Autor {get;set;}
     public int? AnioPublicacion { get; set; }
     public int Paginas { get; set; }
+    public string? Genero { get; set; }
 }
